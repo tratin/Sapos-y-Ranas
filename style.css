@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    margin: auto;
+    padding: 0;
+    background-image: url(./media/fondo.jpg);
+    background-size: 100%;
+    background-attachment: fixed;
+    color: white;
+}
+
+main {
+    flex: 4;
+}
+
+header {
+    flex: 1;
+    text-align: center;
+    align-content: center;
+    font-family:'Momo Trust Display';
+}
+
+header .rana {
+    text-shadow: -5px 0px green;
+}
+header .sapo {
+    text-shadow: -5px 0px olive;
+}
+
+nav {
+    width: 80vw;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    font-family: "Momo Trust Display";
+    background-image: linear-gradient(90deg,#808000 0%, #ffffff00 50%, #008000 100%);
+    color: white;
+    border-radius: 20px;
+}
+
+.tabla {
+    background-color: #29312a8a;
+    align-content: center;
+    margin: auto;
+    width: 58vw;
+}
+
+.navitem {
+    flex: 1;
+    align-content: center;
+}
+
+.navitem.derecha {
+    direction:rtl;
+}
+
+
+li {
+    text-align: justify;
+}
+
+a {
+    text-decoration: underline dotted;
+    color: #57ffbf;
+}
+
+article {
+    font-family: Merriweather;
+    border-radius: 20px;
+    padding: 15px;
+    background-color: #525252a1;
+    border: 2px solid;
+    border-radius: 20px;
+    margin: 0 20vw;
+}
+
+h2 {
+    font-family: Saira;
+    text-align: center;
+    color: white;
+}
+
+#cuadros{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    place-items: center;
+    padding: 20px;
+    margin: 0 10vw;
+}
+
+.box{   
+    text-align: center;
+    align-content: center;
+    border: 2px solid;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #525252a1;
+    margin: 10px;
+}
+
+.box img {
+    width: 20vw;
+    border-radius: 20px;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    align-content: center;
+    font-weight: 100;
+    font-family: Saira;
+    flex: 1;
+    background-color: grey;
+    text-align: center;
+    margin-top: 50px;
+}
